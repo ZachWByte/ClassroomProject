@@ -1,0 +1,51 @@
+.sidebar {
+    width: 220px;
+    background-color: lightblue;
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    padding: 10px;
+}
+
+.sidebar > div {
+    cursor: pointer;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+@keyframes fadeOut {
+    0% {
+        opacity: 1;
+        height: 100%;
+    }
+
+    75% {
+        opacity: 0;
+        height: 100%;
+
+    }
+
+    100% {
+        opacity: 0;
+        height: 0%;
+    }
+}
+
+.removeDiv {
+    animation: fadeOut 4s ease forwards;
+}
+
+.studentAnswer {
+    background-color: red;
+}
+
+.correctAnswer {
+    background-color: green;
+}
+
+.color-gradient {
+    background: linear-gradient(180deg, #dbeafe, #e0e7ff);
+    border-bottom: 1px solid #c7d2fe;
+}
+

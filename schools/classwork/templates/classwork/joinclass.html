@@ -1,0 +1,18 @@
+{% extends "classwork/layout.html" %}
+{% load static %}
+
+{% block script %}
+<script>
+    const current_USERID = {{ request.user.id }};
+</script>
+<script src="{% static 'classwork/joinclass.js' %}"></script>
+{% endblock %}
+
+
+{% block body %}
+<div id="mainBody">
+    Join Class
+</div>
+
+
+{% endblock %}

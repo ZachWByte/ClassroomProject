@@ -1,0 +1,36 @@
+{% extends "classwork/layout.html" %}
+{% load static %}
+
+<!-- this is to access each of the class with the class URL-->
+
+{% block script %}
+<script>
+    let class_url = "{{ class_url }}"
+    let class_authorisation = {{ authorised }}
+    let class_id = {{ class_id }}
+    let found = true;
+
+
+    {% if found %}
+        found = true;
+    {% else %}
+        found = false;
+    {% endif %}
+</script>
+<script type="module" src="{% static 'classwork/EachClassroom/eachclass.js' %}"> </script>
+{% endblock %}
+
+
+{% block body %}
+<div class="container">
+    <div class="row"> 
+        <div id="nav-classroom" class="border border-secondary-subtle sidebar col-4 rounded-4 shadow me-5" style="height: 400px;">
+            
+        </div>
+
+        <div id="mainBody" class="col-8">
+            
+        </div>
+    </div>
+</div>
+{% endblock %}
